@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:19-12-2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,9 +31,129 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CAMU Schedule</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+            margin: 25px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: navy;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container mt-4">
+
+        <h1>CAMU CLASS SCHEDULE</h1>
+
+        <h4 class="text-center text-primary mb-4">
+            Computer Science and Engineering
+        </h4>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped
+            table-hover text-center">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Day</th>
+                        <th>9:00 - 10:00</th>
+                        <th>10:00 - 11:00</th>
+                        <th>11:00 - 12:00</th>
+                        <th>12:00 - 1:00</th>
+                        <th>2:00 - 3:00</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>Monday</th>
+                        <td>Python</td>
+                        <td>Maths</td>
+                        <td>English</td>
+                        <td rowspan="5" class="table-warning">
+                            Lunch Break
+                        </td>
+                        <td>Web Technology</td>
+                    </tr>
+
+                    <tr>
+                        <th>Tuesday</th>
+                        <td>Digital Logic</td>
+                        <td>Python</td>
+                        <td>Physics</td>
+                        <td>Maths</td>
+                    </tr>
+
+                    <tr>
+                        <th>Wednesday</th>
+                        <td>Web Technology</td>
+                        <td>English</td>
+                        <td>Maths</td>
+                        <td>Python Lab</td>
+                    </tr>
+
+                    <tr>
+                        <th>Thursday</th>
+                        <td>Python</td>
+                        <td>Digital Logic</td>
+                        <td>English</td>
+                        <td>Physics</td>
+                    </tr>
+
+                    <tr>
+                        <th>Friday</th>
+                        <td>Maths</td>
+                        <td>Physics</td>
+                        <td>Web Technology</td>
+                        <td>Digital Logic</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 CAMU Schedule | All Rights Reserved
+    </footer>
+
+</body>
+</html>
+```
+
 
 
 ## OUTPUT:
+
+
+<img width="1905" height="700" alt="Screenshot 2026-12-19 180725" src="https://github.com/user-attachments/assets/100014e4-be6f-4c02-8e57-128b96c1fa77" />
 
 
 ## RESULT:
